@@ -28,17 +28,16 @@ A student attendance system that uses a QR code which changes every minute, so s
    git clone https://github.com/Elkhodare/qr-attendance-system.git
    cd qr-attendance-system
    ```
-2. Add your students list in `[students.csv]` (columns: `[id, name]`).
+2. Add your students list in `students.csv` (columns: `id, name`).
 3. Start the server:
    ```bash
-   node [server.js]
+   node server.js
    ```
-4. Open `http://localhost:[3000]` in your browser.
+4. Open `http://localhost:3000` in your browser.
 
 ## Project Structure
 
 ```
-[adjust to your real files]
 ├── server.js
 ├── students.csv
 ├── attendance.csv
